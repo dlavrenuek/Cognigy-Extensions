@@ -5,7 +5,7 @@
   "main": "build/module.js",
   "scripts": {
     "transpile": "tsc -p .",
-    "zip": "tar cfz example.tar.gz build/* package.json package-lock.json README.md icon.png",
+    "zip": "tar cfz example.tar.gz build/* src/* package.json package-lock.json README.md icon.png",
     "build": "npm run transpile && npm run lint && npm run zip",
     "lint": "tslint -c tslint.json src/**/*.ts"
   },
@@ -18,7 +18,7 @@
   "author": "Cognigy GmbH",
   "license": "ISC",
   "dependencies": {
-    "@cognigy/extension-tools": "^0.16.1",
+    "@cognigy/extension-tools": "0.16.5-rc2",
     "axios": "^1.7.7",
     "node-fetch": "^2.7.0"
   },

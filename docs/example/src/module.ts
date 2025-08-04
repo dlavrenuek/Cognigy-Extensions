@@ -8,6 +8,7 @@ import { fullExample } from "./nodes/fullExample";
 
 /* import all connections */
 import { apiKeyConnection } from "./connections/apiKeyConnection";
+import {myKnowledgeImport} from "./knowledge";
 
 export default createExtension({
 	nodes: [
@@ -18,6 +19,10 @@ export default createExtension({
 		randomPathLeft,
 		randomPathRight,
 		fullExample
+	],
+
+	knowledge: [
+		myKnowledgeImport,
 	],
 
 	connections: [
