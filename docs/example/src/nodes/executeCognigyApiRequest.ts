@@ -1,5 +1,4 @@
 import { createNodeDescriptor, INodeFunctionBaseParams } from "@cognigy/extension-tools";
-import axios from 'axios';
 
 /**
  * This file contains a more advanced example as it will also use
@@ -44,8 +43,8 @@ export const executeCognigyApiRequest = createNodeDescriptor({
 		let response, rawResponse: Response;
 
 		try {
-			rawResponse = await axios.get(path);
-			response = rawResponse.body;
+			rawResponse = await fetch(path);
+			response = await rawResponse.text();
 
 			/* write response into 'context' object */
 			context.apiResponse = response;
